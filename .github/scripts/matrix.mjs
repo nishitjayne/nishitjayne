@@ -384,6 +384,16 @@ function main() {
 
 const CARDS = [
   {
+    name: 'nishitjayne-portfolio', status: 'LIVE', meta: 'walk the street ->',
+    desc: 'My portfolio as a 3D Mumbai street. Every shop is a project: scroll down the road and step inside to see the work.',
+    stack: 'Next.js · Three.js · R3F',
+  },
+  {
+    name: 'spacegrow', status: 'LIVE', meta: 'open site ->',
+    desc: 'Client website for a media agency: fast, animated marketing pages with a working contact flow, live on its own domain.',
+    stack: 'React · TypeScript · Netlify',
+  },
+  {
     name: 'dispatch-challan-system', status: 'PRIVATE', meta: '403 forbidden',
     desc: 'Warehouse dispatch and challan system wired into SAP. Passkey logins, PostgreSQL, rate limiting and 49 test files.',
     stack: 'TypeScript · PostgreSQL · SAP',
